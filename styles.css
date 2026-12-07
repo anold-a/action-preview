@@ -1,0 +1,165 @@
+
+
+body{
+  background-color:hsl(210, 46%, 95%);
+  font-size: 13px;
+}
+.article-container{
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  max-height: 400px;
+  max-width: 1440px;
+  margin: auto;
+  margin-top: 80px;
+  background-color: white;
+   border-radius: 10px;
+  overflow: hidden;
+}
+.article-details{
+  padding: 30px;
+  background: inherit;
+  
+}
+h2{
+  color: hsl(217, 19%, 35%);
+  font-size: 40px;
+  font-weight: 700;
+}
+p{
+  font-size: 18px;
+  font-weight: 500;
+}
+.article-sub-details{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+}
+.article-author{
+  display: flex;
+}
+.article-author{
+  gap: 10px;
+}
+.article-author img{
+  border-radius: 50%;
+  height: 70px ;
+  width: 70px ;
+}
+
+.article-container-img{
+ 
+  width: 400px;
+  height: 400px;
+  display: block;
+}
+
+.article-share-btn{
+  height: 30px;
+  width: 30px;
+  background-color: lightgray;
+  border: none;
+  border-radius: 50%;
+}
+.article-share-btn img{
+  height: 18px;
+  width: 18px;
+  color: hsl(217, 19%, 35%);
+}
+
+footer{
+  text-align: center;
+  margin-top: 10px;
+  font-size: 15px;
+}
+
+
+@media (max-width:760px){
+   .article-container{
+    grid-template-columns: 1fr;
+    max-width: 375px;
+    max-height: none;
+   }
+
+   h2{
+    font-size: 25px;
+   }
+
+}
+
+
+
+
+
+
+
+.article-sub-details{
+  position: relative;         
+}
+
+.article-share-btn{
+  position: relative;
+  z-index: 2;                  
+  cursor: pointer;
+}
+.article-share-btn.active{
+  background-color: hsl(214, 17%, 51%);
+}
+.article-share-btn.active img{
+  filter: brightness(0) invert(1);   
+}
+
+
+.share-details{
+  display: none;
+  align-items: center;
+  gap: 20px;
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 20px);
+  padding: 14px 30px;
+  background-color: hsl(217, 19%, 35%);
+  border-radius: 10px;
+  z-index: 3;
+}
+.share-details.active{
+  display: flex;
+}
+.share-details::after{          
+  content: "";
+  position: absolute;
+  top: 100%;
+  right: 10px;
+  border: 10px solid transparent;
+  border-top-color: hsl(217, 19%, 35%);
+}
+.share-details img{
+  height: 20px;
+  width: 20px;
+}
+.share-details p{
+  color: hsl(212, 23%, 69%);
+  font-size: 13px;
+  letter-spacing: 5px;
+  margin: 0;
+}
+
+
+@media (max-width:760px){
+  .article-sub-details{
+    margin: 0 -30px -30px;     
+    padding: 20px 30px;
+  }
+
+  .share-details{
+    position: absolute;
+    inset: 0;                  
+    bottom: 0;
+    border-radius: 0;
+    padding: 0 30px;
+    z-index: 1;
+  }
+  .share-details::after{
+    display: none;             
+  }
+}
