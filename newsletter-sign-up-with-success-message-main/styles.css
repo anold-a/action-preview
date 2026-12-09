@@ -1,0 +1,138 @@
+body{
+  background-color: hsl(234, 29%, 20%);
+
+}
+
+.newsletter-success{
+  background-color: white;
+  background-color: white;
+  margin:  40px auto;
+  max-width: 340px;
+  padding: 20px;
+  border-radius: 20px;
+}
+.success-title{
+  font-size: 30px;
+}
+.email{
+  color: black;
+  font-weight: bolder;
+}
+.newsletter-success p{
+  color:hsl(234, 29%, 20%) ;
+}
+.sucess-btn{
+   padding: 6px 10px;
+  width: 100%;
+  height: 40px;
+  background-color: hsl(235, 18%, 26%);
+  color: hsl(0, 0%, 100%);
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+
+}
+
+.labels{
+  display: flex;
+  text-align: center;
+  align-items: center;
+  gap: 80px;
+  margin-top: 40px;
+}
+#email-error{
+  color: hsl(4, 100%, 67%);
+}
+
+.newsletter-container{
+  background-color: white;
+  margin:  40px auto;
+  max-width: 840px;
+  display: grid;
+  grid-template-columns: 540px 1fr;
+  padding: 20px;
+  border-radius: 20px;
+}
+img{
+  height: 440px;
+  width:auto;
+}
+
+.newsletter-details{
+  padding: 10px;
+}
+h1{
+  font-size: 40px;
+}
+
+
+input{
+  margin-top: 10px;
+  padding: 6px 10px;
+  width: 50%;
+  height: 25px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid hsl(0, 0%,58%);
+}
+input:active{
+  border: 1px solid hsl(235, 18%, 26%);
+}
+button{
+   padding: 6px 10px;
+  width: 55%;
+  height: 40px;
+  background-color: hsl(235, 18%, 26%);
+  color: hsl(0, 0%, 100%);
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+}
+button:hover{
+  background-color: hsl(4, 100%, 67%);
+}
+.highlight{
+  margin-right: 5px;
+  width: 15px;
+  height: 15px;
+}
+p{
+  align-items: center;
+}
+
+.newsletter-sucess-img{
+  width: 50px;
+  height: 50px;
+}
+
+/*mobile view*/
+
+@media (max-width: 768px){
+  .newsletter-container{
+    grid-template-columns:1fr;
+    max-width: 370px;
+    padding: 0;
+  }
+  img{
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    order: 1;
+  }
+
+  .newsletter-details{
+    order: 2;
+  }
+  input{ 
+  width: 90%;
+}
+button{
+  width: 97%;
+}
+.newsletter-details{
+  padding: 10px;
+}
+}
+[hidden] {
+  display: none !important;
+}
