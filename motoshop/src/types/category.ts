@@ -1,0 +1,22 @@
+export type Category = 
+|'Sport'
+|'Cruiser'
+|'Touring'
+|'Dirt'
+|'Adventure'
+|'Naked'
+|'Electric'
+
+
+export interface Motorcycle{
+  id:string;
+  name:string;
+  manufacturer:string;
+  category:Category;
+  price:number;
+  image:string;
+  created_at:Date;
+  description:string;
+  year:number;
+
+}
