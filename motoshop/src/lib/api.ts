@@ -1,4 +1,4 @@
-import type {Motorcycle}  from "./types/category";
+import type {Motorcycle}  from "./definitions";
 
 export async function fetchMotorcycles(): Promise<Motorcycle[]>{
   const response = await fetch("https://cdn.freecodecamp.org/curriculum/labs/data/motorcycle-shop/motorcycles.json");

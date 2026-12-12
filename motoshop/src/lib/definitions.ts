@@ -14,7 +14,7 @@ export interface Motorcycle{
   manufacturer:string;
   category:Category;
   price:number;
-  image:string;
+  image_url:string;
   created_at:Date;
   description:string;
   year:number;

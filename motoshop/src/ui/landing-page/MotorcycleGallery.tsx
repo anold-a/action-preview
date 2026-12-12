@@ -1,7 +1,8 @@
-import type { Motorcycle } from "../types/category";
+
+import type { Motorcycle } from "../../lib/definitions";
 import { useState,useEffect } from "react";
 import MotorCycleCard from "./MotorcycleCard";
-import { fetchMotorcycles } from "../api";
+import { fetchMotorcycles } from "../../lib/api";
 
 
 

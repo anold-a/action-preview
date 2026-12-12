@@ -1,5 +1,5 @@
 
-import Search from "./Search"
+import Search from "./landing-page/Search"
 
 export default  function TopBar(){
 
