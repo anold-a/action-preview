@@ -2,79 +2,117 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Time tracking dashboard</title>
-
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
+  <link rel="stylesheet" href="./styles.css">
+  <title>Amani Labs | Time tracking dashboard</title>
 </head>
+
 <body>
 
-  Report for
-  Jeremy Robson
+<div class="dashboard-container">
+  <div class="dashboard-user">
+    <div class="user-info">
+      <img src="./images/image-jeremy.png" alt="user -image">
+      <h3>Report for</h3>
+      <p>Jeremy Robson</p>
+    </div>
+ 
+    <ul>
+      <li><a href="#daily" id="daily">Daily</a></li>
+      <li><a href="#weekly" id="weekly">Weekly</a></li>
+      <li><a href="#monthly" id="monthly">Monthly</a></li>
+    </ul>
+</div>
+<div class="user-stats">
 
-  Daily
-  Weekly
-  Monthly
+  <div class="top-stats">
+      <div class="stat-detail1">
+        <img  class="work" src="./images/icon-work.svg" alt="working hours" />
 
-  Work
-  5hrs <!-- daily -->
-  Previous - 7hrs <!-- daily -->
-  32hrs <!-- weekly -->
-  Previous - 36hrs <!-- weekly -->
-  103hrs <!-- monthly -->
-  Previous - 128hrs <!-- monthly -->
+        <div class="description">
+          <section class="stat-top">
+          <p>Work</p>
+          <img src="./images/icon-ellipsis.svg" alt="icon-ellipsis" />
+        </section>
+        <p class="hours" id="stat1-current-hrs">32hrs</p>
+        <p class="last-week" id="start1-previous-hrs">Last Week - 36hrs</p>
+        </div>
+        
+      </div>
+      <div class="stat-detail2">
+          <img  class="work" src="./images/icon-play.svg" alt="working hours" />
+        <div class="description">
+  <section class="stat-top">
+          <p>Play</p>
+          <img src="./images/icon-ellipsis.svg" alt="icon-ellipsis" />
+        </section>
+        
+        <p class="hours" id="stat2-current-hrs" >10hrs</p>
+        <p class="last-week" id="start2-previous-hrs">Last Week - 8hrs</p>
+        </div>
+      </div>
+      <div class="stat-detail3">
+         <img  class="work" src="./images/icon-study.svg" alt="working hours" />
+        <div class="description">
+          <section class="stat-top">
+          <p>Study</p>
+          <img src="./images/icon-ellipsis.svg" alt="icon-ellipsis" />
+        </section>
+        <p class="hours" id="stat3-current-hrs">4hrs</p>
+        <p class="last-week" id="start3-previous-hrs">Last Week - 7hrs</p>
+        </div>
+       
+      </div>
+  </div>
 
-  Play
-  1hr <!-- daily -->
-  Previous - 2hrs <!-- daily -->
-  10hrs <!-- weekly -->
-  Previous - 8hrs <!-- weekly -->
-  23hrs <!-- monthly -->
-  Previous - 29hrs <!-- monthly -->
+  <div class="bottom-stats">
+<div class="stat-detail4">
+   <img  class="work" src="./images/icon-exercise.svg" alt="working hours" />
+  <div class="description">
+   <section class="stat-top">
+          <p>Exercise</p>
+          <img src="./images/icon-ellipsis.svg" alt="icon-ellipsis" />
+        </section>
+        <p class="hours" id="stat4-current-hrs">4hrs</p>
+        <p class="last-week" id="start4-previous-hrs">Last Week - 5hrs</p>
+  </div>
+        
+      </div>
+      <div class="stat-detail5">
+          <img  class="work" src="./images/icon-social.svg" alt="working hours" />
+        <div class="description">
+ <section class="stat-top">
+          <p>Social</p>
+          <img src="./images/icon-ellipsis.svg" alt="icon-ellipsis" />
+        </section>
+        <p class="hours" id="stat5-current-hrs">5hrs</p>
+        <p class="last-week" id="start5-previous-hrs">Last Week - 10hrs</p>
+        </div>
+       
+      </div>
+      <div class="stat-detail6">
+        <img  class="work" src="./images/icon-self-care.svg" alt="working hours" />
+        <div class="description">
+         <section class="stat-top">
+          <p>Self Care</p>
+          <img src="./images/icon-ellipsis.svg" alt="icon-ellipsis" />
+        </section>
+        <p class="hours"  id="stat6-current-hrs">2hrs</p>
+        <p class="last-week" id="start6-previous-hrs">Last Week - 2hrs</p>
+        </div>
+        
+      </div>
+  </div>
 
-  Study
-  0hrs <!-- daily -->
-  Previous - 1hr <!-- daily -->
-  4hrs <!-- weekly -->
-  Previous - 7hrs <!-- weekly -->
-  13hrs <!-- monthly -->
-  Previous - 19hrs <!-- monthly -->
-
-  Exercise
-  1hr <!-- daily -->
-  Previous - 1hr <!-- daily -->
-  4hrs <!-- weekly -->
-  Previous - 5hrs <!-- weekly -->
-  11hrs <!-- monthly -->
-  Previous - 18hrs <!-- monthly -->
-
-  Social
-  1hr <!-- daily -->
-  Previous - 3hrs <!-- daily -->
-  5hrs <!-- weekly -->
-  Previous - 10hrs <!-- weekly -->
-  21hrs <!-- monthly -->
-  Previous - 23hrs <!-- monthly -->
-
-  Self Care
-  0hrs <!-- daily -->
-  Previous - 1hr <!-- daily -->
-  2hrs <!-- weekly -->
-  Previous - 2hrs <!-- weekly -->
-  7hrs <!-- monthly -->
-  Previous - 11hrs <!-- monthly -->
-
+</div>
+</div>
+ 
   
   <footer class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
     Coded by <a href="#">Your Name Here</a>.
   </footer>
+  <script src="./index.js"></script>
 </body>
 </html>
