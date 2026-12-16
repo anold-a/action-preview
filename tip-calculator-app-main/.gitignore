@@ -25,5 +25,5 @@ dist-ssr
 
 **/style-guide.md
 **/README-template.md
- public/assets/
+**/public/assets/
 
